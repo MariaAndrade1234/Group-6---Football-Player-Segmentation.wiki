@@ -1,5 +1,1 @@
-Breve descrição do projeto e seus objetivos.
-
-Contexto e motivação para o desenvolvimento da IA.
-
-Tecnologias e ferramentas utilizadas.
+Dataset for computer vision in football, focusing on player detection and segmentation. It includes annotated images of players in various positions and angles, with pixel-level masks for deep learning models. Ideal for researchers, developers, and analysts working on player tracking, movement analysis, and performance metrics.
