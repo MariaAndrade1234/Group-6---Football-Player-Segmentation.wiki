@@ -3,7 +3,7 @@
 | ID     | User Story | Tarefa                                                                 | Status  |
 |--------|------------|------------------------------------------------------------------------|---------|
 | US01   | Validar a integridade dos dados                | Criar script para verificar correspondência entre imagens e máscaras     | To Do   |
-| US01   |                                                | Verificar formatos das imagens (JPG, PNG, etc.)                          | To Do   |
+| US01   | Visualizar espectro de formatos encontrados | Criar script para verificar formatos das imagens (JPG, PNG, etc.)                          | To Do   |
 | US01   |                                                | Validar presença de todos arquivos listados no diretório                | To Do   |
 | US04   | Identificar imagens corrompidas ou duplicadas | Implementar função para detectar imagens corrompidas                    | To Do   |
 | US04   |                                                | Verificar duplicatas por hash/similaridade                              | To Do   |
